@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+<style>
+body { font-family:Arial; background:#eaf2f8; }
+.container { width:700px; margin:30px auto; background:white; padding:25px; }
+h1 { color:#1f4e79; text-align:center; font-size:28px; }
+table { width:100%; border-collapse:collapse; }
+td { padding:10px; vertical-align:top; }
+label { color:#34495e; font-weight:bold; }
+input, select, textarea {
+ width:95%; padding:8px; background:#f8f9f9;
+}
+input[type=radio], input[type=checkbox] { width:auto; }
+.buttons { text-align:center; }
+button { padding:10px 20px; margin:5px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Student Registration Form</h1>
+<form>
+<table>
+<tr><td><label>Full Name</label></td>
+<td><input type="text" name="name" required></td></tr>
+<tr><td><label>Email</label></td>
+<td><input type="email" name="email" required></td></tr>
+<tr><td><label>Password</label></td>
+<td><input type="password" name="password"></td></tr>
+<tr><td><label>Date of Birth</label></td>
+<td><input type="date" name="dob"></td></tr>
+<tr><td><label>Gender</label></td>
+<td>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+</td></tr>
+<tr><td><label>Interests</label></td>
+<td>
+<input type="checkbox" name="interest" value="coding"> Coding
+<input type="checkbox" name="interest" value="sports"> Sports
+</td></tr>
+<tr><td><label>Branch</label></td>
+<td>
+<select name="branch">
+<option>CSE</option><option>ISE</option><option>AIML</option><option>ECE</option>
+</select>
+</td></tr>
+<tr><td><label>Photo</label></td>
+<td><input type="file" name="photo"></td></tr>
+<tr><td><label>Address</label></td>
+<td><textarea name="address" rows="5"></textarea></td></tr>
+<tr><td colspan="2" class="buttons">
+<button type="submit">Register</button>
+<button type="reset">Reset</button>
+</td></tr>
+</table>
+</form>
+</div>
+</body>
+</html>
